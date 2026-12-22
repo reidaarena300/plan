@@ -1,0 +1,22 @@
+# Publica o instalador: baixa o APK indicado em instalador.json, confere o arquivo e cria o release com o nome Plan.apk.
+name: Publicar instalador
+on:
+  push:
+    branches: [main]
+    paths: [instalador.json]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar, conferir e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          versao=$(jq -r .versao instalador.json)
+          curl -fsSL --retry 3 -o Plan.apk "$(jq -r .origem instalador.json)"
+          echo "$(jq -r .sha256 instalador.json)  Plan.apk" | sha256sum -c -
+          gh release create "v$versao" Plan.apk --title "Plan $versao" --notes "Instalador do Plan $versao para Android."
