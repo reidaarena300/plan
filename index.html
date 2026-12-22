@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixar o Plan</title>
+<meta name="description" content="Anotações organizadas em quadros e listas. Grátis, para Android.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1B4F9C">
+<meta property="og:title" content="Plan: suas anotações em quadros">
+<meta property="og:description" content="Baixe o app grátis, para Android.">
+<meta property="og:image" content="https://reidaarena300.github.io/plan/icone.png">
+<link rel="icon" href="icone.png">
+<style>
+  @font-face { font-family: Titulo; src: url(titulo.ttf); font-weight: 600; font-display: swap; }
+  :root { --fundo: #EDF1F5; --superficie: #fff; --borda: #CBD5E0; --coluna: #DFE6ED; --texto: #14202E; --leve: #435468; --principal: #1B4F9C; --sobre: #fff; --selecao: #DCE7F7; }
+  @media (prefers-color-scheme: dark) { :root { --fundo: #0C1826; --superficie: #1E324C; --borda: #2C4362; --coluna: #132236; --texto: #EAF1F8; --leve: #AFC0D3; --principal: #8DBBF3; --sobre: #0C1826; --selecao: #1D3860; } }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--fundo); color: var(--texto); font: 17px/1.55 system-ui, Roboto, "Segoe UI", sans-serif; }
+  main { max-width: 480px; margin: 0 auto; padding: 28px 20px 56px; }
+  h1, h2, .marca, .baixar { font-family: Titulo, system-ui, sans-serif; font-weight: 600; }
+  .marca { display: flex; align-items: center; gap: 12px; font-size: 24px; }
+  .marca img { width: 44px; height: 44px; border-radius: 10px; }
+  h1 { font-size: 40px; line-height: 1.1; margin: 30px 0 12px; text-wrap: balance; }
+  .leve { color: var(--leve); }
+  .quadro { background: #2A5DB0; border-radius: 10px; margin: 24px 0; padding: 14px 0 14px 14px; overflow: hidden; }
+  .quadro > b { display: block; color: #fff; font: 600 20px/1.3 Titulo, sans-serif; margin-bottom: 10px; }
+  .listas { display: flex; gap: 10px; align-items: flex-start; }
+  .lista { flex: 0 0 200px; background: var(--coluna); border-radius: 8px; padding: 10px; font-size: 15px; line-height: 1.35; }
+  .lista > b { display: block; margin-bottom: 8px; }
+  .cartao { background: var(--superficie); border-radius: 8px; padding: 10px; margin-top: 8px; }
+  .cartao small { display: block; color: var(--leve); font-size: 13px; margin-top: 4px; }
+  .baixar { display: flex; align-items: center; justify-content: center; min-height: 58px; border-radius: 10px; background: var(--principal); color: var(--sobre); font-size: 20px; text-decoration: none; }
+  .baixar:active { opacity: .85; }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--principal); outline-offset: 3px; }
+  .ficha { text-align: center; font-size: 15px; margin-top: 10px; }
+  .aviso { background: var(--selecao); border: 1px solid var(--principal); border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; }
+  h2 { font-size: 26px; margin: 42px 0 6px; }
+  ol { padding-left: 24px; margin-top: 16px; display: grid; gap: 16px; }
+  li { padding-left: 6px; } li::marker { font-weight: 600; color: var(--principal); }
+  li b { display: block; }
+  details { border-bottom: 1px solid var(--borda); }
+  summary { cursor: pointer; padding: 14px 0; font-weight: 600; }
+  details p { padding: 0 0 16px; color: var(--leve); }
+</style>
+</head>
+<body>
+<main>
+  <div class="marca"><img src="icone.png" alt="">Plan</div>
+  <h1>Suas anotações, cada uma no seu quadro.</h1>
+  <p class="leve">Separe por assunto, arraste entre listas e marque prazos. Funciona sem internet e, com uma conta, guarda tudo na nuvem.</p>
+  <div class="quadro" role="img" aria-label="Exemplo de um quadro chamado Faculdade, com as listas Aulas e Trabalhos">
+    <b>Faculdade</b>
+    <div class="listas">
+      <div class="lista"><b>Aulas</b><div class="cartao">Resistência dos materiais<small>Flexão e cisalhamento</small></div><div class="cartao">Conforto ambiental</div></div>
+      <div class="lista"><b>Trabalhos</b><div class="cartao">Maquete do terreno<small>Prazo: sexta, 14:30</small></div></div>
+    </div>
+  </div>
+  <p class="aviso" id="iphone" hidden>O Plan ainda não funciona no iPhone. Abra este link em um celular Android.</p>
+  <a class="baixar" href="https://github.com/reidaarena300/plan/releases/latest/download/Plan.apk">Baixar para Android</a>
+  <p class="ficha leve">Grátis. De preferência, use o Wi-Fi.</p>
+
+  <h2>Como instalar</h2>
+  <p class="leve">O Plan não está na Play Store, por isso o celular pede uma permissão a mais.</p>
+  <ol>
+    <li><b>Toque em Baixar para Android</b><span class="leve">Se o navegador avisar que o arquivo pode ser perigoso, confirme o download.</span></li>
+    <li><b>Abra o arquivo baixado</b><span class="leve">Toque no aviso de download concluído ou procure Plan.apk na pasta Downloads.</span></li>
+    <li><b>Libere a instalação</b><span class="leve">Quando o celular bloquear, toque em Configurações e ative “Permitir desta fonte”. Depois, volte.</span></li>
+    <li><b>Toque em Instalar</b><span class="leve">Abra o Plan e crie o primeiro quadro. A conta é opcional.</span></li>
+  </ol>
+
+  <h2>Não deu certo?</h2>
+  <details><summary>Não aparece a opção de permitir</summary><p>Abra as Configurações do celular e pesquise por “apps desconhecidos”. Escolha o navegador que você usou para baixar e ative a permissão. Depois de instalar, você pode desativar de novo.</p></details>
+  <details><summary>Meu Samsung bloqueou a instalação</summary><p>Alguns modelos têm o “Bloqueador automático”, em Configurações, Segurança e privacidade. Ele impede apps de fora da loja. Se quiser instalar o Plan, desative, instale e ligue de novo em seguida.</p></details>
+  <details><summary>O link abriu dentro do WhatsApp ou Instagram</summary><p>Toque nos três pontinhos no canto da tela e escolha abrir no navegador. Depois, toque em Baixar.</p></details>
+</main>
+<script>
+  if (/iPhone|iPad|iPod/.test(navigator.userAgent)) document.getElementById('iphone').hidden = false;
+</script>
+</body>
+</html>
