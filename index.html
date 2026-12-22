@@ -6,15 +6,14 @@
 <title>Baixar o Plan</title>
 <meta name="description" content="Anotações organizadas em quadros e listas. Grátis, para Android.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#1B4F9C">
+<meta name="theme-color" content="#0E1014">
 <meta property="og:title" content="Plan: suas anotações em quadros">
 <meta property="og:description" content="Baixe o app grátis, para Android.">
 <meta property="og:image" content="https://reidaarena300.github.io/plan/icone.png">
 <link rel="icon" href="icone.png">
 <style>
   @font-face { font-family: Titulo; src: url(titulo.ttf); font-weight: 600; font-display: swap; }
-  :root { --fundo: #EDF1F5; --superficie: #fff; --borda: #CBD5E0; --coluna: #DFE6ED; --texto: #14202E; --leve: #435468; --principal: #1B4F9C; --sobre: #fff; --selecao: #DCE7F7; }
-  @media (prefers-color-scheme: dark) { :root { --fundo: #0C1826; --superficie: #1E324C; --borda: #2C4362; --coluna: #132236; --texto: #EAF1F8; --leve: #AFC0D3; --principal: #8DBBF3; --sobre: #0C1826; --selecao: #1D3860; } }
+  :root { color-scheme: dark; --fundo: #0E1014; --superficie: #222631; --borda: #2C313D; --coluna: #181B22; --texto: #FFFFFF; --leve: #A6ADBB; --principal: #A78BFA; --botao: #7C3AED; --selecao: #1E1735; }
   * { box-sizing: border-box; margin: 0; }
   body { background: var(--fundo); color: var(--texto); font: 17px/1.55 system-ui, Roboto, "Segoe UI", sans-serif; }
   main { max-width: 480px; margin: 0 auto; padding: 28px 20px 56px; }
@@ -23,14 +22,14 @@
   .marca img { width: 44px; height: 44px; border-radius: 10px; }
   h1 { font-size: 40px; line-height: 1.1; margin: 30px 0 12px; text-wrap: balance; }
   .leve { color: var(--leve); }
-  .quadro { background: #2A5DB0; border-radius: 10px; margin: 24px 0; padding: 14px 0 14px 14px; overflow: hidden; }
+  .quadro { background: var(--botao); border-radius: 10px; margin: 24px 0; padding: 14px 0 14px 14px; overflow: hidden; }
   .quadro > b { display: block; color: #fff; font: 600 20px/1.3 Titulo, sans-serif; margin-bottom: 10px; }
   .listas { display: flex; gap: 10px; align-items: flex-start; }
   .lista { flex: 0 0 200px; background: var(--coluna); border-radius: 8px; padding: 10px; font-size: 15px; line-height: 1.35; }
   .lista > b { display: block; margin-bottom: 8px; }
   .cartao { background: var(--superficie); border-radius: 8px; padding: 10px; margin-top: 8px; }
   .cartao small { display: block; color: var(--leve); font-size: 13px; margin-top: 4px; }
-  .baixar { display: flex; align-items: center; justify-content: center; min-height: 58px; border-radius: 10px; background: var(--principal); color: var(--sobre); font-size: 20px; text-decoration: none; }
+  .baixar { display: flex; align-items: center; justify-content: center; min-height: 58px; border-radius: 10px; background: var(--botao); color: #fff; font-size: 20px; text-decoration: none; }
   .baixar:active { opacity: .85; }
   a:focus-visible, summary:focus-visible { outline: 3px solid var(--principal); outline-offset: 3px; }
   .ficha { text-align: center; font-size: 15px; margin-top: 10px; }
