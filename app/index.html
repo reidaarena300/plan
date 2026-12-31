@@ -15,6 +15,17 @@
   * { scrollbar-width: thin; scrollbar-color: rgba(128, 136, 152, 0.55) transparent; }
   body { overflow: hidden; }
   #root { display: flex; height: 100%; flex: 1; }
+  /* Movimentos do PC. Só transform, opacity e cores, curtos. */
+  :root { --saida: cubic-bezier(0.23, 1, 0.32, 1); }
+  [role="button"], [role="link"], [role="radio"], [role="checkbox"] { transition: background-color 150ms ease, border-color 150ms ease, opacity 150ms ease, filter 150ms ease; }
+  [data-caixa] { transition: background-color 150ms ease, border-color 150ms ease; }
+  [data-caixa="sim"] svg { animation: surgir 160ms var(--saida); }
+  [data-janela] { animation: esmaecer 200ms var(--saida); }
+  [data-painel] { animation: abrir 220ms var(--saida); }
+  @keyframes esmaecer { from { opacity: 0; } }
+  @keyframes abrir { from { opacity: 0; transform: scale(0.97); } }
+  @keyframes surgir { from { opacity: 0; transform: scale(0.8); } }
+  @media (prefers-reduced-motion: reduce) { [data-painel], [data-caixa="sim"] svg { animation-name: esmaecer; } }
   /* Mouse e teclado: o que dá para clicar responde ao passar por cima, e o foco aparece só para quem usa Tab. */
   @media (hover: hover) { [role="button"]:hover, [role="link"]:hover, [role="radio"]:hover, [role="checkbox"]:hover { filter: brightness(1.12); } }
   :focus { outline: none; }
@@ -30,6 +41,6 @@
 <body>
 <noscript>O Plan precisa do JavaScript ligado no navegador.</noscript>
 <div id="root"></div>
-<script src="/plan/app/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/plan/app/_expo/static/js/web/__common-c9cce20a6df9cb887efb26fb57355837.js" defer></script><script src="/plan/app/_expo/static/js/web/index-e3edb31ea57c4183cbf9cd8821ae8192.js" defer></script>
+<script src="/plan/app/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/plan/app/_expo/static/js/web/__common-2c4808ab8ad518b79769a8edc0e40621.js" defer></script><script src="/plan/app/_expo/static/js/web/index-863aaaf013542cd7cdcec1454b8bd73d.js" defer></script>
 </body>
 </html>
