@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Baixar o Plan</title>
-<meta name="description" content="Anotações organizadas em quadros e listas. Grátis, para Android.">
+<meta name="description" content="Anotações organizadas em quadros e listas. Grátis, para Android e para o computador.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0E1014">
 <meta property="og:title" content="Plan: suas anotações em quadros">
-<meta property="og:description" content="Baixe o app grátis, para Android.">
+<meta property="og:description" content="Grátis, para Android e para o computador.">
 <meta property="og:image" content="https://reidaarena300.github.io/plan/icone.png">
 <link rel="icon" href="icone.png">
 <style>
@@ -31,6 +31,7 @@
   .cartao small { display: block; color: var(--leve); font-size: 13px; margin-top: 4px; }
   .baixar { display: flex; align-items: center; justify-content: center; min-height: 58px; border-radius: 10px; background: var(--botao); color: #fff; font-size: 20px; text-decoration: none; }
   .baixar:active { opacity: .85; }
+  .pc { background: none; border: 1px solid var(--borda); margin-top: 18px; }
   a:focus-visible, summary:focus-visible { outline: 3px solid var(--principal); outline-offset: 3px; }
   .ficha { text-align: center; font-size: 15px; margin-top: 10px; }
   .aviso { background: var(--selecao); border: 1px solid var(--principal); border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; }
@@ -58,6 +59,8 @@
   <p class="aviso" id="iphone" hidden>O Plan ainda não funciona no iPhone. Abra este link em um celular Android.</p>
   <a class="baixar" href="https://github.com/reidaarena300/plan/releases/latest/download/Plan.apk">Baixar para Android</a>
   <p class="ficha leve">Grátis, 109 MB. De preferência, use o Wi-Fi.</p>
+  <a class="baixar pc" href="app/">Abrir no computador</a>
+  <p class="ficha leve">Não precisa baixar nada: abre no navegador.</p>
 
   <h2>Como instalar</h2>
   <p class="leve">O Plan não está na Play Store, por isso o celular pede uma permissão a mais.</p>
@@ -67,6 +70,15 @@
     <li><b>Libere a instalação</b><span class="leve">Quando o celular bloquear, toque em Configurações e ative “Permitir desta fonte”. Depois, volte.</span></li>
     <li><b>Toque em Instalar</b><span class="leve">Abra o Plan e crie o primeiro quadro. A conta é opcional.</span></li>
   </ol>
+
+  <h2>No computador</h2>
+  <p class="leve">As notas do celular aparecem no computador quando os dois estão na mesma conta.</p>
+  <ol>
+    <li><b>No celular, entre em uma conta</b><span class="leve">No Plan, abra os Ajustes e toque em Conta. Se já aparece o seu e-mail, está pronto.</span></li>
+    <li><b>Abra o Plan no computador</b><span class="leve">Use o botão acima, no Chrome ou no Edge, e entre com a mesma conta.</span></li>
+    <li><b>Instale, se quiser</b><span class="leve">Nos Ajustes, clique em Instalar no PC. Ele ganha ícone e janela própria e abre sem internet.</span></li>
+  </ol>
+  <p class="leve" style="margin-top:16px">Os avisos continuam tocando no celular.</p>
 
   <h2>Já tem o Plan?</h2>
   <p class="leve">Baixe e instale por cima, sem desinstalar. Suas notas continuam no celular. O widget marca notas e hábitos sem abrir o app: segure um espaço vazio da tela inicial, toque em Widgets e escolha o Plan.</p>

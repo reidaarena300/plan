@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Plan</title>
+<meta name="description" content="Suas notas, seus hábitos e o seu dia, no computador e no celular.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E1014">
+<link rel="manifest" href="/plan/app/manifest.json">
+<link rel="apple-touch-icon" href="/plan/app/icone-192.png">
+<style>
+  html, body { height: 100%; margin: 0; background: #0E1014; }
+  html { color-scheme: dark; }
+  * { scrollbar-width: thin; scrollbar-color: rgba(128, 136, 152, 0.55) transparent; }
+  body { overflow: hidden; }
+  #root { display: flex; height: 100%; flex: 1; }
+  /* Mouse e teclado: o que dá para clicar responde ao passar por cima, e o foco aparece só para quem usa Tab. */
+  @media (hover: hover) { [role="button"]:hover, [role="link"]:hover, [role="radio"]:hover, [role="checkbox"]:hover { filter: brightness(1.12); } }
+  :focus { outline: none; }
+  :focus-visible:not(input):not(textarea) { outline: 2px solid #A78BFA; outline-offset: 2px; border-radius: 8px; }
+</style>
+<script>
+  // Quem abre um endereço de dentro do Plan chega pela página de erro do site (404.html), que manda para cá.
+  (function () { var ir = new URLSearchParams(location.search).get('ir'); if (ir && /^\/[a-z]/.test(ir)) history.replaceState(null, '', location.pathname.replace(/\/$/, '') + ir); })();
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); window.planConvite = e; dispatchEvent(new Event('plan-convite')); });
+  window.addEventListener('appinstalled', function () { window.planConvite = null; dispatchEvent(new Event('plan-convite')); });
+</script>
+<link rel="icon" href="/plan/app/favicon.ico"/></head>
+<body>
+<noscript>O Plan precisa do JavaScript ligado no navegador.</noscript>
+<div id="root"></div>
+<script src="/plan/app/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/plan/app/_expo/static/js/web/__common-c9cce20a6df9cb887efb26fb57355837.js" defer></script><script src="/plan/app/_expo/static/js/web/index-e3edb31ea57c4183cbf9cd8821ae8192.js" defer></script>
+</body>
+</html>

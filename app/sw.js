@@ -1,0 +1,29 @@
+// Guarda o Plan inteiro para abrir sem internet. A lista de arquivos e a versão entram na hora de gerar (scripts/pc.mjs).
+const VERSAO = '426cf987b6f0', ARQUIVOS = ["_expo/static/js/web/[id]-40e11e26fda7c3edc94929d68752c8a1.js","_expo/static/js/web/[id]-b64eaaa8cb4f6ed715663f90751e0dc4.js","_expo/static/js/web/[id]-ca1a155b6fc4a212a695a555cd9e59bc.js","_expo/static/js/web/__common-c9cce20a6df9cb887efb26fb57355837.js","_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js","_expo/static/js/web/_layout-121c8db336bb4394000f1af084fdbc9e.js","_expo/static/js/web/_layout-f96f8548f33562ccf3e7dad9b1087785.js","_expo/static/js/web/agenda-4e0b9dfaf965639071161033bcc94982.js","_expo/static/js/web/agendas-5008434e22bed5fb5bc0439dfd759914.js","_expo/static/js/web/ajustes-97ab131ab145fa55476c8a5b24edcf34.js","_expo/static/js/web/anotar-c76a1353e6b994eaf371f4623eb725b2.js","_expo/static/js/web/arquivadas-5fa3efe392c088b91321fb69e1068697.js","_expo/static/js/web/buscar-368bfe02d2101693b98e9ef4ef251a56.js","_expo/static/js/web/comemorativas-2e83df7904064c6ee9bdf0505c14a5b8.js","_expo/static/js/web/conectar-6cbf8e1f53995efbe6b0e40a12247574.js","_expo/static/js/web/conta-8edcf66ea9ee09784bf09136f79c2f82.js","_expo/static/js/web/editar-a4381e98f3444660b0b015384efcafbc.js","_expo/static/js/web/entrada-da7a6e65c87ef3fa87981f97d2e34068.js","_expo/static/js/web/habitos-baabe166166ade672922131a45dc32ee.js","_expo/static/js/web/index-ce8609ddad06af6cba7c63f2fbe2dfe0.js","_expo/static/js/web/index-e3edb31ea57c4183cbf9cd8821ae8192.js","_expo/static/js/web/index-fb26f80f888fc3dcf853724ee283894b.js","_expo/static/js/web/lixeira-3e42f05ac900c81e4797746df3ab6405.js","_expo/static/js/web/modelos-656d434aef1e11f9c8f0db61f52ce7d9.js","_expo/static/js/web/quadros-6ab0fe05426e032855015e79ddf6c5fc.js","_expo/static/js/web/revisao-6f6b1f312c8b8617bf21f616f70eaf7d.js","assets/assets/favicon.c61b3a155e5fba2845e5982816b6f610.png","assets/node_modules/@expo-google-fonts/ibm-plex-sans-condensed/600SemiBold/IBMPlexSansCondensed_600SemiBold.69babe806a04b9d7c98d3fff0942fb0b.ttf","assets/node_modules/@expo-google-fonts/ibm-plex-sans/400Regular/IBMPlexSans_400Regular.f7c4c8c20e7d7fc722d9b99ff968f80c.ttf","assets/node_modules/@expo-google-fonts/ibm-plex-sans/500Medium/IBMPlexSans_500Medium.d68c561bec0bcba82f4077af34396997.ttf","assets/node_modules/@expo-google-fonts/ibm-plex-sans/600SemiBold/IBMPlexSans_600SemiBold.fe6e832454c49a59775ee4efb3867543.ttf","assets/node_modules/expo-router/assets/arrow_down.017bc6ba3fc25503e5eb5e53826d48a8.png","assets/node_modules/expo-router/assets/error.d1ea1496f9057eb392d5bbf3732a61b7.png","assets/node_modules/expo-router/assets/file.19eeb73b9593a38f8e9f418337fc7d10.png","assets/node_modules/expo-router/assets/forward.d8b800c443b8972542883e0b9de2bdc6.png","assets/node_modules/expo-router/assets/pkg.ab19f4cbc543357183a20571f68380a3.png","assets/node_modules/expo-router/assets/react-navigation/elements/back-icon-mask.0a328cd9c1afd0afe8e3b1ec5165b1b4.png","assets/node_modules/expo-router/assets/react-navigation/elements/back-icon.35ba0eaec5a4f5ed12ca16fabeae451d.png","assets/node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55.png","assets/node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55@2x.png","assets/node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55@3x.png","assets/node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55@4x.png","assets/node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7.png","assets/node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7@2x.png","assets/node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7@3x.png","assets/node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7@4x.png","assets/node_modules/expo-router/assets/react-navigation/elements/search-icon.286d67d3f74808a60a78d3ebf1a5fb57.png","assets/node_modules/expo-router/assets/sitemap.412dd9275b6b48ad28f5e3d81bb1f626.png","assets/node_modules/expo-router/assets/unmatched.20e71bdf79e3a97bf55fd9e164041578.png","favicon.ico","icone-192.png","icone-512.png","icone-cheio-512.png","index.html","manifest.json"], CAIXA = `plan-app-${VERSAO}`, BASE = new URL('./', self.location).pathname;
+
+self.addEventListener('install', (e) => e.waitUntil((async () => {
+  const caixa = await caches.open(CAIXA);
+  // Os nomes com código no meio nunca mudam de conteúdo: aproveita os que já estão guardados e baixa só o que mudou.
+  await Promise.all(ARQUIVOS.map(async (a) => {
+    const fixo = /[.-][0-9a-f]{32}\./.test(a), pronto = fixo ? await caches.match(BASE + a) : null, r = pronto ?? await fetch(BASE + a, { cache: fixo ? 'default' : 'reload' });
+    if (!r.ok) throw new Error(`${a}: ${r.status}`);
+    await caixa.put(BASE + a, r);
+  }));
+})()));
+
+self.addEventListener('activate', (e) => e.waitUntil((async () => {
+  // O endereço é dividido com outras páginas: só mexe nas caixas do Plan.
+  for (const nome of await caches.keys()) if (nome.startsWith('plan-app-') && nome !== CAIXA) await caches.delete(nome);
+  await self.clients.claim();
+})()));
+
+self.addEventListener('message', (e) => { if (e.data === 'usar') self.skipWaiting(); });
+
+self.addEventListener('fetch', (e) => {
+  const url = new URL(e.request.url);
+  if (e.request.method !== 'GET' || url.origin !== self.location.origin || !url.pathname.startsWith(BASE)) return;
+  e.respondWith((async () => {
+    const caixa = await caches.open(CAIXA), guardado = await caixa.match(e.request.mode === 'navigate' ? `${BASE}index.html` : url.pathname);
+    return guardado ?? fetch(e.request);
+  })());
+});
